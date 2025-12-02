@@ -1,0 +1,10 @@
+^C:\USERS\ZYUZK\DESKTOP\ПРОЭКТЫ\BULLETARCENGINE\BULLETARCENGINE\BUILD\CMAKEFILES\2C37F6AE4C6DFA49F270EB91F8C552CE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine -BC:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/BulletArcEngine.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

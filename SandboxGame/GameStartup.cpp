@@ -1,7 +1,10 @@
 
 #include "GameStartup.h"
 #include "ECS/World.h"
+#include "Core/Window.h"
+
 #include <iostream>
+#include <GLFW/glfw3.h>
 
 namespace BulletArc {
 
@@ -18,7 +21,11 @@ void SandboxApp::OnShutdown() {
 }
 
 void SandboxApp::OnUpdate(float dt) {
-    std::cout << "Tick dt=" << dt << std::endl;
+    (void)dt;
+
+    // Просто очищаем экран приятным цветом
+    glClearColor(0.10f, 0.10f, 0.15f, 1.0f);
+    glClear(GL_COLOR_BUFFER_BIT);
 }
 
 Application* CreateApplication() {

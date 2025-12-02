@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/3534aec0e043d03302587bb148ba1a29/glfw-populate.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/634d270df926732a4107e423bba94a9c/glfw-populate-complete.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-build.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-configure.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-download.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-install.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-mkdir.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-patch.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-test.rule
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-update.rule

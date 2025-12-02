@@ -18,7 +18,6 @@ void VisualGraph::Execute() {
     std::unordered_map<int, Value> values;
 
     // Очень простой проход: просто вызываем Execute у всех нод
-    // В будущем здесь будет топологическая сортировка + передача данных по линкам.
     for (auto& [id, node] : m_Nodes) {
         node->Execute(values);
     }

@@ -4,6 +4,8 @@
 
 namespace BulletArc {
 
+class Window;
+
 class Application {
 public:
     Application() = default;
@@ -15,6 +17,11 @@ protected:
     virtual void OnInit() {}
     virtual void OnShutdown() {}
     virtual void OnUpdate(float dt) {}
+
+    Window* GetWindow() const { return m_Window; }
+
+private:
+    Window* m_Window = nullptr;
 };
 
 // Фабричная функция, реализуется в SandboxGame

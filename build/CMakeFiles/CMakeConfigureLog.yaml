@@ -1,0 +1,1956 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+      Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:24.
+      
+      Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdCXX\\CompilerIdCXX.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+      PrepareForBuild:
+        Tworzenie katalogu тАЮDebug\\тАЭ.
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Tworzenie katalogu тАЮDebug\\CompilerIdCXX.tlog\\тАЭ.
+      InitializeBuildStatus:
+        Trwa tworzenie тАЮDebug\\CompilerIdCXX.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+        Modyfikowanie тАЮDebug\\CompilerIdCXX.tlog\\unsuccessfulbuildтАЭ.
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Usuwanie pliku тАЮDebug\\CompilerIdCXX.tlog\\unsuccessfulbuildтАЭ.
+        Modyfikowanie тАЮDebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstateтАЭ.
+      Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdCXX\\CompilerIdCXX.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe).
+      
+      Kompilacja powiod┼Вa si─Щ.
+          Ostrze┼╝enia: 0
+          Liczba b┼В─Щd├│w: 0
+      
+      Czas, kt├│ry up┼Вyn─Е┼В: 00:00:01.07
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/4.2.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/PuTTY/lld-link.com"
+      - "C:/Program Files/PuTTY/lld-link.exe"
+      - "C:/Program Files/PuTTY/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/mt.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/mt.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/ProgramData/chocolatey/bin/mt.com"
+      - "C:/ProgramData/chocolatey/bin/mt.exe"
+      - "C:/ProgramData/chocolatey/bin/mt"
+      - "C:/Program Files/PuTTY/mt.com"
+      - "C:/Program Files/PuTTY/mt.exe"
+      - "C:/Program Files/PuTTY/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/mt"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/mt"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/mt.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/mt"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/mt.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/mt.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/mt"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/mt"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/mt.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/mt.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/"
+      - "C:/Program Files (x86)/BulletArcEngine/"
+    searched_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/rc.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/rc.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/ProgramData/chocolatey/bin/rc.com"
+      - "C:/ProgramData/chocolatey/bin/rc.exe"
+      - "C:/ProgramData/chocolatey/bin/rc"
+      - "C:/Program Files/PuTTY/rc.com"
+      - "C:/Program Files/PuTTY/rc.exe"
+      - "C:/Program Files/PuTTY/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/rc"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/rc"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/rc.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/rc"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/rc.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/rc.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/rc"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/rc"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/rc.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/rc.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/rc.com"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/rc.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/rc"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/rc.com"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/rc.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/rc"
+      - "C:/Program Files (x86)/BulletArcEngine/rc.com"
+      - "C:/Program Files (x86)/BulletArcEngine/rc.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BulletArcEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/BulletArcEngine"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-sydl5b"
+      binary: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-sydl5b"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-sydl5b'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_32589.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+        Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:25.
+        
+        Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sydl5b\\cmTC_32589.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Tworzenie katalogu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sydl5b\\Debug\\тАЭ.
+          Tworzenie katalogu тАЮcmTC_32589.dir\\Debug\\cmTC_32589.tlog\\тАЭ.
+        InitializeBuildStatus:
+          Trwa tworzenie тАЮcmTC_32589.dir\\Debug\\cmTC_32589.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+          Modyfikowanie тАЮcmTC_32589.dir\\Debug\\cmTC_32589.tlog\\unsuccessfulbuildтАЭ.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_32589.dir\\Debug\\\\" /Fd"cmTC_32589.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35209 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_32589.dir\\Debug\\\\" /Fd"cmTC_32589.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sydl5b\\Debug\\cmTC_32589.exe" /INCREMENTAL /ILK:"cmTC_32589.dir\\Debug\\cmTC_32589.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-sydl5b/Debug/cmTC_32589.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-sydl5b/Debug/cmTC_32589.lib" /MACHINE:X64  /machine:x64 cmTC_32589.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_32589.vcxproj -> C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sydl5b\\Debug\\cmTC_32589.exe
+        FinalizeBuildStatus:
+          Usuwanie pliku тАЮcmTC_32589.dir\\Debug\\cmTC_32589.tlog\\unsuccessfulbuildтАЭ.
+          Modyfikowanie тАЮcmTC_32589.dir\\Debug\\cmTC_32589.tlog\\cmTC_32589.lastbuildstateтАЭ.
+        Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sydl5b\\cmTC_32589.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe).
+        
+        Kompilacja powiod┼Вa si─Щ.
+            Ostrze┼╝enia: 0
+            Liczba b┼В─Щd├│w: 0
+        
+        Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.53
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35209.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindGit.cmake:111 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake:1884 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake:1619 (__FetchContent_populateSubbuild)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake:2155:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake:2155 (cmake_language)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake:2394 (__FetchContent_Populate)"
+      - "CMakeLists.txt:16 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git.cmd"
+      - "git"
+    candidate_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/"
+      - "C:/Program Files (x86)/BulletArcEngine/"
+      - "C:/Users/zyuzk/AppData/Local/Atlassian/SourceTree/git_local/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git.cmd.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git.cmd.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git.cmd"
+      - "C:/Windows/System32/git.cmd.com"
+      - "C:/Windows/System32/git.cmd.exe"
+      - "C:/Windows/System32/git.cmd"
+      - "C:/Windows/git.cmd.com"
+      - "C:/Windows/git.cmd.exe"
+      - "C:/Windows/git.cmd"
+      - "C:/Windows/System32/wbem/git.cmd.com"
+      - "C:/Windows/System32/wbem/git.cmd.exe"
+      - "C:/Windows/System32/wbem/git.cmd"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd"
+      - "C:/Windows/System32/OpenSSH/git.cmd.com"
+      - "C:/Windows/System32/OpenSSH/git.cmd.exe"
+      - "C:/Windows/System32/OpenSSH/git.cmd"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd"
+      - "C:/Program Files/nodejs/git.cmd.com"
+      - "C:/Program Files/nodejs/git.cmd.exe"
+      - "C:/Program Files/nodejs/git.cmd"
+      - "C:/ProgramData/chocolatey/bin/git.cmd.com"
+      - "C:/ProgramData/chocolatey/bin/git.cmd.exe"
+      - "C:/ProgramData/chocolatey/bin/git.cmd"
+      - "C:/Program Files/PuTTY/git.cmd.com"
+      - "C:/Program Files/PuTTY/git.cmd.exe"
+      - "C:/Program Files/PuTTY/git.cmd"
+      - "C:/Program Files/Git/cmd/git.cmd.com"
+      - "C:/Program Files/Git/cmd/git.cmd.exe"
+      - "C:/Program Files/Git/cmd/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/git.cmd"
+      - "C:/Program Files/dotnet/git.cmd.com"
+      - "C:/Program Files/dotnet/git.cmd.exe"
+      - "C:/Program Files/dotnet/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/git.cmd"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/git.cmd"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/git.cmd.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/git.cmd.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/git.cmd"
+      - "C:/Program Files/bin/git.cmd.com"
+      - "C:/Program Files/bin/git.cmd.exe"
+      - "C:/Program Files/bin/git.cmd"
+      - "C:/Program Files/sbin/git.cmd.com"
+      - "C:/Program Files/sbin/git.cmd.exe"
+      - "C:/Program Files/sbin/git.cmd"
+      - "C:/Program Files/git.cmd.com"
+      - "C:/Program Files/git.cmd.exe"
+      - "C:/Program Files/git.cmd"
+      - "C:/Program Files (x86)/bin/git.cmd.com"
+      - "C:/Program Files (x86)/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/bin/git.cmd"
+      - "C:/Program Files (x86)/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/sbin/git.cmd"
+      - "C:/Program Files (x86)/git.cmd.com"
+      - "C:/Program Files (x86)/git.cmd.exe"
+      - "C:/Program Files (x86)/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Program Files/CMake/sbin/git.cmd.com"
+      - "C:/Program Files/CMake/sbin/git.cmd.exe"
+      - "C:/Program Files/CMake/sbin/git.cmd"
+      - "C:/Program Files/CMake/git.cmd.com"
+      - "C:/Program Files/CMake/git.cmd.exe"
+      - "C:/Program Files/CMake/git.cmd"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/git.cmd.com"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/git.cmd"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/git.cmd"
+      - "C:/Program Files (x86)/BulletArcEngine/git.cmd.com"
+      - "C:/Program Files (x86)/BulletArcEngine/git.cmd.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/git.cmd"
+      - "C:/Users/zyuzk/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
+      - "C:/Users/zyuzk/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
+      - "C:/Users/zyuzk/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/git"
+      - "C:/Windows/System32/git.com"
+      - "C:/Windows/System32/git.exe"
+      - "C:/Windows/System32/git"
+      - "C:/Windows/git.com"
+      - "C:/Windows/git.exe"
+      - "C:/Windows/git"
+      - "C:/Windows/System32/wbem/git.com"
+      - "C:/Windows/System32/wbem/git.exe"
+      - "C:/Windows/System32/wbem/git"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git"
+      - "C:/Windows/System32/OpenSSH/git.com"
+      - "C:/Windows/System32/OpenSSH/git.exe"
+      - "C:/Windows/System32/OpenSSH/git"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git"
+      - "C:/Program Files/nodejs/git.com"
+      - "C:/Program Files/nodejs/git.exe"
+      - "C:/Program Files/nodejs/git"
+      - "C:/ProgramData/chocolatey/bin/git.com"
+      - "C:/ProgramData/chocolatey/bin/git.exe"
+      - "C:/ProgramData/chocolatey/bin/git"
+      - "C:/Program Files/PuTTY/git.com"
+      - "C:/Program Files/PuTTY/git.exe"
+      - "C:/Program Files/PuTTY/git"
+      - "C:/Program Files/Git/cmd/git.com"
+    found: "C:/Program Files/Git/cmd/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BulletArcEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/BulletArcEngine"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BulletArcEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/BulletArcEngine"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+      Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:34.
+      
+      Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdC\\CompilerIdC.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+      PrepareForBuild:
+        Tworzenie katalogu тАЮDebug\\тАЭ.
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Tworzenie katalogu тАЮDebug\\CompilerIdC.tlog\\тАЭ.
+      InitializeBuildStatus:
+        Trwa tworzenie тАЮDebug\\CompilerIdC.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+        Modyfikowanie тАЮDebug\\CompilerIdC.tlog\\unsuccessfulbuildтАЭ.
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Usuwanie pliku тАЮDebug\\CompilerIdC.tlog\\unsuccessfulbuildтАЭ.
+        Modyfikowanie тАЮDebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstateтАЭ.
+      Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\4.2.0\\CompilerIdC\\CompilerIdC.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe).
+      
+      Kompilacja powiod┼Вa si─Щ.
+          Ostrze┼╝enia: 0
+          Liczba b┼В─Щd├│w: 0
+      
+      Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.58
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/4.2.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/"
+      - "C:/Program Files (x86)/BulletArcEngine/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/PuTTY/lld-link.com"
+      - "C:/Program Files/PuTTY/lld-link.exe"
+      - "C:/Program Files/PuTTY/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/CMake/sbin/lld-link.com"
+      - "C:/Program Files/CMake/sbin/lld-link.exe"
+      - "C:/Program Files/CMake/sbin/lld-link"
+      - "C:/Program Files/CMake/lld-link.com"
+      - "C:/Program Files/CMake/lld-link.exe"
+      - "C:/Program Files/CMake/lld-link"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/lld-link.com"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/lld-link.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/lld-link"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/lld-link.com"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/lld-link"
+      - "C:/Program Files (x86)/BulletArcEngine/lld-link.com"
+      - "C:/Program Files (x86)/BulletArcEngine/lld-link.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BulletArcEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/BulletArcEngine"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-fe5s11"
+      binary: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-fe5s11"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-fe5s11'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3a73a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+        Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:35.
+        
+        Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fe5s11\\cmTC_3a73a.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Tworzenie katalogu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fe5s11\\Debug\\тАЭ.
+          Tworzenie katalogu тАЮcmTC_3a73a.dir\\Debug\\cmTC_3a73a.tlog\\тАЭ.
+        InitializeBuildStatus:
+          Trwa tworzenie тАЮcmTC_3a73a.dir\\Debug\\cmTC_3a73a.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+          Modyfikowanie тАЮcmTC_3a73a.dir\\Debug\\cmTC_3a73a.tlog\\unsuccessfulbuildтАЭ.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_3a73a.dir\\Debug\\\\" /Fd"cmTC_3a73a.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35209 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_3a73a.dir\\Debug\\\\" /Fd"cmTC_3a73a.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fe5s11\\Debug\\cmTC_3a73a.exe" /INCREMENTAL /ILK:"cmTC_3a73a.dir\\Debug\\cmTC_3a73a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-fe5s11/Debug/cmTC_3a73a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-fe5s11/Debug/cmTC_3a73a.lib" /MACHINE:X64  /machine:x64 cmTC_3a73a.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_3a73a.vcxproj -> C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fe5s11\\Debug\\cmTC_3a73a.exe
+        FinalizeBuildStatus:
+          Usuwanie pliku тАЮcmTC_3a73a.dir\\Debug\\cmTC_3a73a.tlog\\unsuccessfulbuildтАЭ.
+          Modyfikowanie тАЮcmTC_3a73a.dir\\Debug\\cmTC_3a73a.tlog\\cmTC_3a73a.lastbuildstateтАЭ.
+        Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fe5s11\\cmTC_3a73a.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe).
+        
+        Kompilacja powiod┼Вa si─Щ.
+            Ostrze┼╝enia: 0
+            Liczba b┼В─Щd├│w: 0
+        
+        Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.56
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35209.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-uydhtt"
+      binary: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-uydhtt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-uydhtt'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d72db.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+        Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:36.
+        
+        Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\cmTC_d72db.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Tworzenie katalogu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\Debug\\тАЭ.
+          Tworzenie katalogu тАЮcmTC_d72db.dir\\Debug\\cmTC_d72db.tlog\\тАЭ.
+        InitializeBuildStatus:
+          Trwa tworzenie тАЮcmTC_d72db.dir\\Debug\\cmTC_d72db.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+          Modyfikowanie тАЮcmTC_d72db.dir\\Debug\\cmTC_d72db.tlog\\unsuccessfulbuildтАЭ.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d72db.dir\\Debug\\\\" /Fd"cmTC_d72db.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\src.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35209 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d72db.dir\\Debug\\\\" /Fd"cmTC_d72db.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\src.c"
+          src.c
+        C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\cmTC_d72db.vcxproj]
+        Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\cmTC_d72db.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe) тАФ NIEPOWODZENIE.
+        
+        Kompilacja NIE POWIOD┼БA SI─Ш.
+        
+        тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\cmTC_d72db.vcxprojтАЭ (domy┼Ыlny element docelowy) (1)->
+        (element docelowy ClCompile) -> 
+          C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uydhtt\\cmTC_d72db.vcxproj]
+        
+            Ostrze┼╝enia: 0
+            Liczba b┼В─Щd├│w: 1
+        
+        Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.42
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-d90a8a"
+      binary: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-d90a8a"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-d90a8a'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d76ef.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+        Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:36.
+        
+        Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\cmTC_d76ef.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Tworzenie katalogu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\Debug\\тАЭ.
+          Tworzenie katalogu тАЮcmTC_d76ef.dir\\Debug\\cmTC_d76ef.tlog\\тАЭ.
+        InitializeBuildStatus:
+          Trwa tworzenie тАЮcmTC_d76ef.dir\\Debug\\cmTC_d76ef.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+          Modyfikowanie тАЮcmTC_d76ef.dir\\Debug\\cmTC_d76ef.tlog\\unsuccessfulbuildтАЭ.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d76ef.dir\\Debug\\\\" /Fd"cmTC_d76ef.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\CheckFunctionExists.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35209 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d76ef.dir\\Debug\\\\" /Fd"cmTC_d76ef.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\Debug\\cmTC_d76ef.exe" /INCREMENTAL /ILK:"cmTC_d76ef.dir\\Debug\\cmTC_d76ef.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-d90a8a/Debug/cmTC_d76ef.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-d90a8a/Debug/cmTC_d76ef.lib" /MACHINE:X64  /machine:x64 cmTC_d76ef.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\cmTC_d76ef.vcxproj]
+        Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\cmTC_d76ef.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe) тАФ NIEPOWODZENIE.
+        
+        Kompilacja NIE POWIOD┼БA SI─Ш.
+        
+        тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\cmTC_d76ef.vcxprojтАЭ (domy┼Ыlny element docelowy) (1)->
+        (element docelowy Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d90a8a\\cmTC_d76ef.vcxproj]
+        
+            Ostrze┼╝enia: 0
+            Liczba b┼В─Щd├│w: 1
+        
+        Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.46
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-j0rzg6"
+      binary: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-j0rzg6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-j0rzg6'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_13ec6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Wersja programu MSBuild 17.14.10+8b8e13593 dla .NET Framework
+        Kompilacja rozpocz─Щ┼Вa si─Щ 2.12.2025 13:54:37.
+        
+        Projekt тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\cmTC_13ec6.vcxprojтАЭ w w─Щ┼║le 1 (domy┼Ыlne elementy docelowe).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Tworzenie katalogu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\Debug\\тАЭ.
+          Tworzenie katalogu тАЮcmTC_13ec6.dir\\Debug\\cmTC_13ec6.tlog\\тАЭ.
+        InitializeBuildStatus:
+          Trwa tworzenie тАЮcmTC_13ec6.dir\\Debug\\cmTC_13ec6.tlog\\unsuccessfulbuildтАЭ, poniewa┼╝ okre┼Ыlono "AlwaysCreate".
+          Modyfikowanie тАЮcmTC_13ec6.dir\\Debug\\cmTC_13ec6.tlog\\unsuccessfulbuildтАЭ.
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_13ec6.dir\\Debug\\\\" /Fd"cmTC_13ec6.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\CheckFunctionExists.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35209 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_13ec6.dir\\Debug\\\\" /Fd"cmTC_13ec6.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\Debug\\cmTC_13ec6.exe" /INCREMENTAL /ILK:"cmTC_13ec6.dir\\Debug\\cmTC_13ec6.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-j0rzg6/Debug/cmTC_13ec6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/zyuzk/Desktop/╨Я╤А╨╛╤Н╨║╤В╤Л/BulletArcEngine/bulletarcengine/build/CMakeFiles/CMakeScratch/TryCompile-j0rzg6/Debug/cmTC_13ec6.lib" /MACHINE:X64  /machine:x64 cmTC_13ec6.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\cmTC_13ec6.vcxproj]
+        Kompilowanie projektu тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\cmTC_13ec6.vcxprojтАЭ wykonane (domy┼Ыlne elementy docelowe) тАФ NIEPOWODZENIE.
+        
+        Kompilacja NIE POWIOD┼БA SI─Ш.
+        
+        тАЮC:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\cmTC_13ec6.vcxprojтАЭ (domy┼Ыlny element docelowy) (1)->
+        (element docelowy Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [C:\\Users\\zyuzk\\Desktop\\╨Я╤А╨╛╤Н╨║╤В╤Л\\BulletArcEngine\\bulletarcengine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j0rzg6\\cmTC_13ec6.vcxproj]
+        
+            Ostrze┼╝enia: 0
+            Liczba b┼В─Щd├│w: 1
+        
+        Czas, kt├│ry up┼Вyn─Е┼В: 00:00:00.44
+        
+      exitCode: 1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindDoxygen.cmake:770 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindDoxygen.cmake:955 (_Doxygen_find_doxygen)"
+      - "build/_deps/glfw-src/docs/CMakeLists.txt:35 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_EXECUTABLE"
+    description: "Doxygen documentation generation tool (https://www.doxygen.nl)"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "doxygen"
+    candidate_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/"
+      - "C:/Program Files (x86)/BulletArcEngine/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/doxygen.com"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/doxygen.exe"
+      - "C:/Program Files/Microsoft/jdk-17.0.15.6-hotspot/bin/doxygen"
+      - "C:/Windows/System32/doxygen.com"
+      - "C:/Windows/System32/doxygen.exe"
+      - "C:/Windows/System32/doxygen"
+      - "C:/Windows/doxygen.com"
+      - "C:/Windows/doxygen.exe"
+      - "C:/Windows/doxygen"
+      - "C:/Windows/System32/wbem/doxygen.com"
+      - "C:/Windows/System32/wbem/doxygen.exe"
+      - "C:/Windows/System32/wbem/doxygen"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen"
+      - "C:/Windows/System32/OpenSSH/doxygen.com"
+      - "C:/Windows/System32/OpenSSH/doxygen.exe"
+      - "C:/Windows/System32/OpenSSH/doxygen"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen"
+      - "C:/Program Files/nodejs/doxygen.com"
+      - "C:/Program Files/nodejs/doxygen.exe"
+      - "C:/Program Files/nodejs/doxygen"
+      - "C:/ProgramData/chocolatey/bin/doxygen.com"
+      - "C:/ProgramData/chocolatey/bin/doxygen.exe"
+      - "C:/ProgramData/chocolatey/bin/doxygen"
+      - "C:/Program Files/PuTTY/doxygen.com"
+      - "C:/Program Files/PuTTY/doxygen.exe"
+      - "C:/Program Files/PuTTY/doxygen"
+      - "C:/Program Files/Git/cmd/doxygen.com"
+      - "C:/Program Files/Git/cmd/doxygen.exe"
+      - "C:/Program Files/Git/cmd/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python311/doxygen"
+      - "C:/Program Files/dotnet/doxygen.com"
+      - "C:/Program Files/dotnet/doxygen.exe"
+      - "C:/Program Files/dotnet/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Launcher/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/Scripts/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/Programs/Python/Python310/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/Microsoft/WindowsApps/doxygen"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Roaming/npm/doxygen"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/doxygen.com"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/doxygen.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2025.1.1.1/bin/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/GitHubDesktop/bin/doxygen"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/doxygen.com"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/doxygen.exe"
+      - "C:/Users/zyuzk/AppData/Local/PowerToys/doxygen"
+      - "C:/Program Files/bin/doxygen.com"
+      - "C:/Program Files/bin/doxygen.exe"
+      - "C:/Program Files/bin/doxygen"
+      - "C:/Program Files/sbin/doxygen.com"
+      - "C:/Program Files/sbin/doxygen.exe"
+      - "C:/Program Files/sbin/doxygen"
+      - "C:/Program Files/doxygen.com"
+      - "C:/Program Files/doxygen.exe"
+      - "C:/Program Files/doxygen"
+      - "C:/Program Files (x86)/bin/doxygen.com"
+      - "C:/Program Files (x86)/bin/doxygen.exe"
+      - "C:/Program Files (x86)/bin/doxygen"
+      - "C:/Program Files (x86)/sbin/doxygen.com"
+      - "C:/Program Files (x86)/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/sbin/doxygen"
+      - "C:/Program Files (x86)/doxygen.com"
+      - "C:/Program Files (x86)/doxygen.exe"
+      - "C:/Program Files (x86)/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Program Files/CMake/sbin/doxygen.com"
+      - "C:/Program Files/CMake/sbin/doxygen.exe"
+      - "C:/Program Files/CMake/sbin/doxygen"
+      - "C:/Program Files/CMake/doxygen.com"
+      - "C:/Program Files/CMake/doxygen.exe"
+      - "C:/Program Files/CMake/doxygen"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/doxygen.com"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/doxygen.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/bin/doxygen"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/doxygen.com"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/sbin/doxygen"
+      - "C:/Program Files (x86)/BulletArcEngine/doxygen.com"
+      - "C:/Program Files (x86)/BulletArcEngine/doxygen.exe"
+      - "C:/Program Files (x86)/BulletArcEngine/doxygen"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.com"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.exe"
+      - "/REGISTRY-NOTFOUND/bin/doxygen"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-17.0.15.6-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\zyuzk\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2025.1.1.1\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\zyuzk\\AppData\\Local\\PowerToys\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BulletArcEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/BulletArcEngine"
+...

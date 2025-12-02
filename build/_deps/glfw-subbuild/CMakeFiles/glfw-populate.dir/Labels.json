@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/3534aec0e043d03302587bb148ba1a29/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/634d270df926732a4107e423bba94a9c/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/zyuzk/Desktop/\u041f\u0440\u043e\u044d\u043a\u0442\u044b/BulletArcEngine/bulletarcengine/build/_deps/glfw-subbuild/CMakeFiles/ddb32933176145cbd080aa8d13089825/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

@@ -1,32 +1,39 @@
 
 #include "Core/Application.h"
 #include "Core/Time.h"
+#include "Core/Window.h"
 
 #include <chrono>
 
 namespace BulletArc {
 
 void Application::Run() {
+    // Создаём окно
+    WindowProps props;
+    props.width  = 1280;
+    props.height = 720;
+    props.title  = "Bullet Arc Engine - Sandbox";
+
+    m_Window = new Window(props);
+
     OnInit();
 
     bool running = true;
     Time time;
 
-    while (running) {
+    while (running && !m_Window->ShouldClose()) {
         float dt = time.Tick();
+
         OnUpdate(dt);
 
-        // Здесь позже можно добавить обработку окна / событий.
-        // Сейчас цикл бесконечный, пользователь сам должен завершать приложение.
-        // Для прототипа можно просто ограничить количество кадров.
-        static int frameCounter = 0;
-        frameCounter++;
-        if (frameCounter > 300) { // ~5 сек при 60 FPS
-            running = false;
-        }
+        m_Window->SwapBuffers();
+        m_Window->PollEvents();
     }
 
     OnShutdown();
+
+    delete m_Window;
+    m_Window = nullptr;
 }
 
 } // namespace BulletArc

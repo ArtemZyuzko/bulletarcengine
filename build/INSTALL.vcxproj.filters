@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zyuzk\Desktop\Проэкты\BulletArcEngine\bulletarcengine\build\CMakeFiles\2c37f6ae4c6dfa49f270eb91f8c552ce\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{72E91E76-AF24-3C33-9ACF-D780A2B68DB6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

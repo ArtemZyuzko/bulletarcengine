@@ -1,0 +1,16 @@
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/CMakeFiles/uninstall.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/src/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/_deps/glfw-build/docs/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/Engine/CMakeFiles/EngineLib.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/Engine/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/Engine/CMakeFiles/ALL_BUILD.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/SandboxGame/CMakeFiles/SandboxGame.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/SandboxGame/CMakeFiles/INSTALL.dir
+C:/Users/zyuzk/Desktop/Проэкты/BulletArcEngine/bulletarcengine/build/SandboxGame/CMakeFiles/ALL_BUILD.dir

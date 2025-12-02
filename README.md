@@ -1,31 +1,22 @@
+
 # 🔥 Bullet Arc Engine
 
-**Bullet Arc Engine** — это прототип собственного C++-движка, заточенного под 3D-игры (в первую очередь выживалки) с возможностью дальнейшего добавления визуального скриптинга в стиле Blueprint’ов.
+Прототип собственного C++-движка с окном на GLFW и зачатком ECS + визуального скриптинга.
 
-Сейчас это **каркас**: базовый цикл приложения, простейший ECS и зачаток системы визуальных нод. Поверх этого можно постепенно наращивать рендер, физику, редактор и геймплей.
+## Сборка
 
----
+```bash
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
 
-## 📁 Структура проекта
+CMake автоматически подтянет GLFW из GitHub (нужен интернет при первом запуске конфигурации).
 
-```text
-BulletArcEngine/
-  CMakeLists.txt        # корневой CMake
-  README.md
+После сборки запускай:
 
-  Engine/               # ядро движка (как библиотека EngineLib)
-    CMakeLists.txt
-    Core/
-      Application.h/.cpp
-      Time.h/.cpp
-    ECS/
-      Entity.h
-      World.h/.cpp
-    Scripting/
-      VisualNode.h
-      VisualGraph.h/.cpp
+- Windows: `build/SandboxGame/Debug/SandboxGame.exe` (или `Release/SandboxGame.exe`)
+- Linux/macOS: бинарник `SandboxGame` в соответствующей папке.
 
-  SandboxGame/          # пример/песочница, использующая движок
-    CMakeLists.txt
-    main.cpp
-    GameStartup.h/.cpp
+При запуске откроется окно `Bullet Arc Engine - Sandbox` 1280x720 с тёмно-синим фоном.

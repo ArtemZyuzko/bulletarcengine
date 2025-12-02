@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\zyuzk\Desktop\Проэкты\BulletArcEngine\bulletarcengine\build\CMakeFiles\4015b58a0517e3b6de2f2a0da745164d\uninstall.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\zyuzk\Desktop\Проэкты\BulletArcEngine\bulletarcengine\build\_deps\glfw-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\zyuzk\Desktop\Проэкты\BulletArcEngine\bulletarcengine\build\_deps\glfw-build\CMakeFiles\uninstall" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{72E91E76-AF24-3C33-9ACF-D780A2B68DB6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
